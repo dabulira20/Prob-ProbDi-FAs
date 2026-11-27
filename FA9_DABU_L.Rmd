@@ -1,6 +1,6 @@
 ---
 title: "SEC2_APM1110-FA9-DABU, L."
-subtitle: "GitHub: https://github.com/dabulira20/Prob-ProbDi-FAs/tree/main/FA9"
+subtitle: "GitHub: https://github.com/dabulira20/Prob-ProbDi-FAs/tree/main/FA9_Conditional_Distributions"
 date: "`r Sys.Date()`"
 output:
   pdf_document:
